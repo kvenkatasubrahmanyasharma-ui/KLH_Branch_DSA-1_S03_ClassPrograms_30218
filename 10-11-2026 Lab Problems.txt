@@ -1,0 +1,8 @@
+1. Write java program to read and display array elements. 
+	1a.Also print elements in reverse order.
+2. Write java program to find sum of all array elements.
+	2a. Sum and average
+3. Find largest element in array.
+4. Find smallest element in array.
+5. Count even and odd numbers in the array.
+6. To search an element in give array.
